@@ -1,9 +1,23 @@
 {
   "campus": "Grulla High School",
-  "date": "2026-11-29",
-  "displayDate": "Sunday, November 29, 2026",
-  "status": "WEEKEND",
+  "date": "2026-11-30",
+  "displayDate": "Monday, November 30, 2026",
+  "status": "AVAILABLE",
   "title": "TODAY'S LUNCH MENU",
-  "lunchItems": [],
-  "duration": 30
+  "lunchItems": [
+    "Chicken Tender & Chef Salad",
+    "Country Steak and Creamy Gravy",
+    "Popcorn Chicken",
+    "Oat Roll",
+    "Cheesy Broccoli",
+    "Roasted Carrot Sticks",
+    "Chillin  Frozen Cups",
+    "Fruit Fresh  Apple",
+    "Craisin Crunch Pack",
+    "Milk Asst."
+  ],
+  "featuredEntree": "Country Steak and Creamy Gravy",
+  "duration": 30,
+  "featuredPhoto": null,
+  "fallbackImage": "https://riocafe956-png.github.io/cnp-digital-signage/food-images/cnp-logo.png"
 }
