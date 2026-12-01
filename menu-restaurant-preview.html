@@ -319,7 +319,22 @@ async function loadLunchMenu(){
     document.getElementById('campus').textContent=menu.campus||'GRULLA HIGH SCHOOL';
     document.getElementById('menuDate').textContent=menu.displayDate||'';
     if (menu.date !== localToday()) {
-  setMenuAvailability(false);
+  showMessage('Menu date does not match today.');
+  console.warn(
+    'Menu date mismatch:',
+    'JSON date =', menu.date,
+    'Texas date =', localToday()
+  );
+  return;
+}
+
+if (
+  menu.status !== 'AVAILABLE' ||
+  !Array.isArray(menu.lunchItems) ||
+  menu.lunchItems.length === 0
+) {
+  showMessage('Lunch menu is currently unavailable.');
+  console.warn('Menu unavailable:', menu);
   return;
 }
 
