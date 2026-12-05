@@ -1,23 +1,9 @@
 {
   "campus": "Grulla High School",
-  "date": "2026-12-04",
-  "displayDate": "Friday, December 4, 2026",
-  "status": "AVAILABLE",
+  "date": "2026-12-05",
+  "displayDate": "Saturday, December 5, 2026",
+  "status": "WEEKEND",
   "title": "TODAY'S LUNCH MENU",
-  "lunchItems": [
-    "Brisket Burger",
-    "Pull Pork Burger",
-    "Chili Dog",
-    "Cheese Sauce",
-    "Potato Salad",
-    "Creamy Corn",
-    "Fruit  Orange",
-    "Fruit  Grapes",
-    "Craisin Crunch Pack",
-    "Milk Asst."
-  ],
-  "featuredEntree": "Pull Pork Burger",
-  "duration": 30,
-  "featuredPhoto": null,
-  "fallbackImage": "https://riocafe956-png.github.io/cnp-digital-signage/food-images/cnp-logo.png"
+  "lunchItems": [],
+  "duration": 30
 }
