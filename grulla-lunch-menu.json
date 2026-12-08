@@ -6,20 +6,20 @@
   "title": "TODAY'S LUNCH MENU",
   "lunchItems": [
     "Fruitastic Yogurt Tray",
-    "Chicken Burger",
-    "Spicy Chicken Burger",
     "Cheeseburger",
+    "Spicy Chicken Burger",
+    "Chicken Burger",
     "Roasted Red Potatoes",
     "Fresh Burger Salad",
-    "Fruit: Peaches Sliced",
+    "Fruit : Grapes",
     "Crunch Pack Craisin",
     "Milk Asst."
   ],
-  "featuredEntree": "Chicken Burger",
+  "featuredEntree": "Cheeseburger",
   "duration": 30,
   "featuredPhoto": {
-    "name": "Chicken Burger.png",
-    "url": "https://riocafe956-png.github.io/cnp-digital-signage/food-images/Chicken%20Burger.png"
+    "name": "Cheeseburger.png",
+    "url": "https://riocafe956-png.github.io/cnp-digital-signage/food-images/Cheeseburger.png"
   },
   "fallbackImage": "https://riocafe956-png.github.io/cnp-digital-signage/food-images/cnp-logo.png"
 }
