@@ -1,27 +1,23 @@
 {
   "campus": "Grulla High School",
-  "date": "2026-12-08",
-  "displayDate": "Tuesday, December 8, 2026",
+  "date": "2026-12-09",
+  "displayDate": "Wednesday, December 9, 2026",
   "status": "AVAILABLE",
   "title": "TODAY'S LUNCH MENU",
   "lunchItems": [
-    "Fruitastic Yogurt Tray",
-    "Cheeseburger",
-    "Spicy Chicken Burger",
-    "Chicken Burger",
-    "Roasted Red Potatoes",
-    "Fresh Burger Salad",
-    "Fruit : Banana",
-    "Fruit: Pear",
-    "Fruit : Grapes",
+    "Chicken Salad & Chef Salad",
+    "Frito Pie",
+    "Cheese Sauce",
+    "Chicken Flautas",
+    "Charro Beans",
+    "Fresh Cabbage Salad",
+    "Cilantro Rice",
+    "Fruit : Orange",
     "Crunch Pack Craisin",
     "Milk Asst."
   ],
-  "featuredEntree": "Cheeseburger",
+  "featuredEntree": "Frito Pie",
   "duration": 30,
-  "featuredPhoto": {
-    "name": "Cheeseburger.png",
-    "url": "https://riocafe956-png.github.io/cnp-digital-signage/food-images/Cheeseburger.png"
-  },
+  "featuredPhoto": null,
   "fallbackImage": "https://riocafe956-png.github.io/cnp-digital-signage/food-images/cnp-logo.png"
 }
