@@ -1,21 +1,9 @@
 {
   "campus": "Grulla High School",
-  "date": "2026-12-11",
-  "displayDate": "Friday, December 11, 2026",
-  "status": "AVAILABLE",
+  "date": "2026-12-12",
+  "displayDate": "Saturday, December 12, 2026",
+  "status": "WEEKEND",
   "title": "TODAY'S LUNCH MENU",
-  "lunchItems": [
-    "Chicken Alfredo",
-    "Italian Roll",
-    "Roasted Cauliflower",
-    "Savory Green Beans",
-    "Fruit : Cantaloupe",
-    "Fruit: Orange",
-    "Crunch Pack Craisin",
-    "Milk Asst."
-  ],
-  "featuredEntree": "Italian Roll",
-  "duration": 30,
-  "featuredPhoto": null,
-  "fallbackImage": "https://riocafe956-png.github.io/cnp-digital-signage/food-images/cnp-logo.png"
+  "lunchItems": [],
+  "duration": 30
 }
