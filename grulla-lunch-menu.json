@@ -1,9 +1,20 @@
 {
   "campus": "Grulla High School",
-  "date": "2026-12-13",
-  "displayDate": "Sunday, December 13, 2026",
-  "status": "WEEKEND",
+  "date": "2026-12-14",
+  "displayDate": "Monday, December 14, 2026",
+  "status": "AVAILABLE",
   "title": "TODAY'S LUNCH MENU",
-  "lunchItems": [],
-  "duration": 30
+  "lunchItems": [
+    "Popcorn Chicken",
+    "Steamed Rice",
+    "Steamed Carrot Coins",
+    "Cheesy Broccoli",
+    "Fruit Orange Mandarin",
+    "Crunch Pack Craisin",
+    "Milk Asst."
+  ],
+  "featuredEntree": "Steamed Rice",
+  "duration": 30,
+  "featuredPhoto": null,
+  "fallbackImage": "https://riocafe956-png.github.io/cnp-digital-signage/food-images/cnp-logo.png"
 }
