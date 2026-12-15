@@ -1,19 +1,20 @@
 {
   "campus": "Grulla High School",
-  "date": "2026-12-14",
-  "displayDate": "Monday, December 14, 2026",
+  "date": "2026-12-15",
+  "displayDate": "Tuesday, December 15, 2026",
   "status": "AVAILABLE",
   "title": "TODAY'S LUNCH MENU",
   "lunchItems": [
-    "Popcorn Chicken",
-    "Steamed Rice",
-    "Steamed Carrot Coins",
-    "Cheesy Broccoli",
-    "Fruit Orange Mandarin",
+    "Pepperoni Pizza  (alpha)",
+    "Pepperoni Pizza  (Wild Mikes )",
+    "Roasted Cauliflower",
+    "Caesar salad",
+    "Marinara Dipping Sauce",
+    "Fruit Cantaloupe",
     "Crunch Pack Craisin",
     "Milk Asst."
   ],
-  "featuredEntree": "Steamed Rice",
+  "featuredEntree": "Pepperoni Pizza  (Wild Mikes )",
   "duration": 30,
   "featuredPhoto": null,
   "fallbackImage": "https://riocafe956-png.github.io/cnp-digital-signage/food-images/cnp-logo.png"
