@@ -1,8 +1,8 @@
 {
   "campus": "Grulla High School",
-  "date": "2026-12-25",
-  "displayDate": "Friday, December 25, 2026",
-  "status": "NO_MENU",
+  "date": "2026-12-26",
+  "displayDate": "Saturday, December 26, 2026",
+  "status": "WEEKEND",
   "title": "TODAY'S LUNCH MENU",
   "lunchItems": [],
   "duration": 30
